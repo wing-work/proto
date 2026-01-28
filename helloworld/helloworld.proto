@@ -36,3 +36,11 @@ message HelloRequest {
 message HelloReply {
   string message = 1;
 }
+
+message HelloNewRequest {
+  string name = 1;
+}
+
+message HelloNewReply {
+  string message = 1;
+}
