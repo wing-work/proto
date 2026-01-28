@@ -29,6 +29,8 @@
 
 syntax = "proto3";
 
+import "google/api/annotations.proto";
+
 package routeguide;
 
 // option features.field_presence = IMPLICIT;
@@ -47,7 +49,11 @@ service RouteGuide {
   //
   // A feature with an empty name is returned if there's no feature at the given
   // position.
-  rpc GetFeature(Point) returns (Feature) {}
+  rpc GetFeature(Point) returns (Feature) {
+    option (google.api.http) = {
+      get: "/v1/feature"
+    };
+  }
 
   // A server-to-client streaming RPC.
   //
