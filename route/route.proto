@@ -34,7 +34,7 @@ import "google/api/annotations.proto";
 package routeguide;
 
 // option features.field_presence = IMPLICIT;
-option go_package = "google.golang.org/grpc/examples/route_guide/routeguide";
+option go_package = "github.com/wing-work/proto/routeguide;routeguide";
 option java_multiple_files = true;
 option java_package = "io.grpc.examples.routeguide";
 option java_outer_classname = "RouteGuideProto";
